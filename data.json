@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T02:05:26.129Z",
+ "asOf": "2026-12-04T15:06:41.128Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -9,8 +9,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 12.32,
-   "closeDate": "2026-12-03",
+   "price": 11.91,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.12,
     "exDate": "2026-11-06"
@@ -23,7 +23,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 5.844155844155844,
+   "annualizedYield": 6.045340050377834,
    "yieldBasis": "下次已公告配息",
    "recentDividends": [
     {
@@ -58,12 +58,12 @@
     }
    ],
    "trailingAnnualDividend": 1.44,
-   "trailingYield": 11.688311688311687,
+   "trailingYield": 12.090680100755668,
    "trailing12mSum": 0.6,
    "trailing12mCount": 5,
    "trailingBasis": "配息紀錄不足一年，以近 5 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 314,
+   "aumBillionTwd": 303,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00400A"
@@ -74,8 +74,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 7.13,
-   "closeDate": "2026-12-03",
+   "price": 6.89,
+   "closeDate": "2026-12-04",
    "latestDividend": null,
    "nextDividend": null,
    "nextDividendSource": null,
@@ -91,7 +91,7 @@
    "trailing12mCount": 0,
    "trailingBasis": "尚無配息紀錄",
    "trailingComplete": false,
-   "aumBillionTwd": 208,
+   "aumBillionTwd": 201,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方基金名稱與公開資料",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00405A"
@@ -102,8 +102,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 48.99,
-   "closeDate": "2026-12-03",
+   "price": 48.22,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 1.72,
     "exDate": "2026-10-22"
@@ -113,7 +113,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 14.04368238416003,
+   "annualizedYield": 14.267938614682704,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -143,12 +143,12 @@
     }
    ],
    "trailingAnnualDividend": 4.936,
-   "trailingYield": 10.075525617472953,
+   "trailingYield": 10.236416424720034,
    "trailing12mSum": 4.936,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 7703,
+   "aumBillionTwd": 7557,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/0056"
@@ -159,8 +159,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 38.88,
-   "closeDate": "2026-12-03",
+   "price": 38.76,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 1.6,
     "exDate": "2026-08-18"
@@ -170,7 +170,7 @@
    "frequency": "半年配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 2,
-   "annualizedYield": 8.23045267489712,
+   "annualizedYield": 8.25593395252838,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -195,7 +195,7 @@
     }
    ],
    "trailingAnnualDividend": 2.3,
-   "trailingYield": 5.915637860082304,
+   "trailingYield": 5.9339525283797725,
    "trailing12mSum": 2.3,
    "trailing12mCount": 2,
    "trailingBasis": "近 12 個月實際配息",
@@ -211,8 +211,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "美國",
-   "price": 26.1,
-   "closeDate": "2026-12-03",
+   "price": 25.75,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.68,
     "exDate": "2026-07-16"
@@ -222,7 +222,7 @@
    "frequency": "半年配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 2,
-   "annualizedYield": 5.2107279693486594,
+   "annualizedYield": 5.281553398058253,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -237,7 +237,7 @@
     }
    ],
    "trailingAnnualDividend": 1.33,
-   "trailingYield": 5.095785440613026,
+   "trailingYield": 5.165048543689321,
    "trailing12mSum": 1.33,
    "trailing12mCount": 2,
    "trailingBasis": "近 12 個月實際配息",
@@ -253,8 +253,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 59.9,
-   "closeDate": "2026-12-03",
+   "price": 59.55,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 1.25,
     "exDate": "2026-09-21"
@@ -267,7 +267,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.347245409015025,
+   "annualizedYield": 8.39630562552477,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -297,12 +297,12 @@
     }
    ],
    "trailingAnnualDividend": 3.81,
-   "trailingYield": 6.360601001669449,
+   "trailingYield": 6.397984886649874,
    "trailing12mSum": 3.81,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 1008,
+   "aumBillionTwd": 1001,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00713"
@@ -313,8 +313,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "美國",
-   "price": 13.94,
-   "closeDate": "2026-12-03",
+   "price": 13.79,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.141,
     "exDate": "2026-10-19"
@@ -324,7 +324,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 4.045911047345768,
+   "annualizedYield": 4.0899202320522114,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -354,7 +354,7 @@
     }
    ],
    "trailingAnnualDividend": 0.564,
-   "trailingYield": 4.045911047345768,
+   "trailingYield": 4.0899202320522114,
    "trailing12mSum": 0.564,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
@@ -370,8 +370,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 26.55,
-   "closeDate": "2026-12-03",
+   "price": 26.29,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.11,
     "exDate": "2026-11-17"
@@ -384,7 +384,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 5.423728813559322,
+   "annualizedYield": 5.477367820464055,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -444,7 +444,7 @@
     }
    ],
    "trailingAnnualDividend": 1.32,
-   "trailingYield": 4.971751412429379,
+   "trailingYield": 5.020920502092051,
    "trailing12mSum": 1.1,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
@@ -460,8 +460,8 @@
    "issuer": "復華證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 87.85,
-   "closeDate": "2026-12-03",
+   "price": 86.1,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 1.828,
     "exDate": "2026-11-18"
@@ -471,7 +471,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.323278315310189,
+   "annualizedYield": 8.492450638792102,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -501,7 +501,7 @@
     }
    ],
    "trailingAnnualDividend": 3.614,
-   "trailingYield": 4.1138303927148545,
+   "trailingYield": 4.197444831591173,
    "trailing12mSum": 3.614,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
@@ -517,8 +517,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "美國",
-   "price": 14.8,
-   "closeDate": "2026-12-03",
+   "price": 14.68,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.21,
     "exDate": "2026-11-20"
@@ -528,7 +528,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 5.675675675675675,
+   "annualizedYield": 5.722070844686648,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -558,7 +558,7 @@
     }
    ],
    "trailingAnnualDividend": 0.84,
-   "trailingYield": 5.675675675675675,
+   "trailingYield": 5.722070844686648,
    "trailing12mSum": 0.84,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
@@ -574,8 +574,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 29.77,
-   "closeDate": "2026-12-03",
+   "price": 29.26,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 1.25,
     "exDate": "2026-11-17"
@@ -585,7 +585,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 16.795431642593215,
+   "annualizedYield": 17.088174982911823,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -615,12 +615,12 @@
     }
    ],
    "trailingAnnualDividend": 2.49,
-   "trailingYield": 8.364124958011422,
+   "trailingYield": 8.50991114149009,
    "trailing12mSum": 2.49,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 6059,
+   "aumBillionTwd": 5934,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00878"
@@ -631,8 +631,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "中國",
-   "price": 15.14,
-   "closeDate": "2026-12-03",
+   "price": 15.05,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.55,
     "exDate": "2026-07-16"
@@ -642,7 +642,7 @@
    "frequency": "半年配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 2,
-   "annualizedYield": 7.26552179656539,
+   "annualizedYield": 7.308970099667775,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -657,12 +657,12 @@
     }
    ],
    "trailingAnnualDividend": 1,
-   "trailingYield": 6.605019815059444,
+   "trailingYield": 6.644518272425248,
    "trailing12mSum": 1,
    "trailing12mCount": 2,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 271,
+   "aumBillionTwd": 269,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00882"
@@ -673,8 +673,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 17.14,
-   "closeDate": "2026-12-03",
+   "price": 16.97,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.075,
     "exDate": "2026-11-17"
@@ -687,7 +687,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 8.751458576429405,
+   "annualizedYield": 8.83912787271656,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -747,12 +747,12 @@
     }
    ],
    "trailingAnnualDividend": 0.9,
-   "trailingYield": 5.250875145857643,
+   "trailingYield": 5.303476723629936,
    "trailing12mSum": 0.75,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 241,
+   "aumBillionTwd": 238,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00900"
@@ -763,8 +763,8 @@
    "issuer": "永豐證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 16.85,
-   "closeDate": "2026-12-03",
+   "price": 16.66,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.268,
     "exDate": "2026-10-27"
@@ -777,7 +777,7 @@
    "frequency": "雙月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 6,
-   "annualizedYield": 9.543026706231455,
+   "annualizedYield": 9.65186074429772,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -807,12 +807,12 @@
     }
    ],
    "trailingAnnualDividend": 1.2876,
-   "trailingYield": 7.6415430267062305,
+   "trailingYield": 7.728691476590637,
    "trailing12mSum": 1.073,
    "trailing12mCount": 5,
    "trailingBasis": "配息紀錄不足一年，以近 5 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 26,
+   "aumBillionTwd": 25,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00907"
@@ -823,8 +823,8 @@
    "issuer": "凱基證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 29.52,
-   "closeDate": "2026-12-03",
+   "price": 29,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.6,
     "exDate": "2026-09-16"
@@ -837,7 +837,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.130081300813007,
+   "annualizedYield": 8.275862068965518,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -867,12 +867,12 @@
     }
    ],
    "trailingAnnualDividend": 1.78,
-   "trailingYield": 6.029810298102981,
+   "trailingYield": 6.137931034482759,
    "trailing12mSum": 1.78,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 144,
+   "aumBillionTwd": 141,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00915"
@@ -883,8 +883,8 @@
    "issuer": "大華銀證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 30.66,
-   "closeDate": "2026-12-03",
+   "price": 30.31,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 1.75,
     "exDate": "2026-09-18"
@@ -897,7 +897,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 20.22178734507502,
+   "annualizedYield": 20.455295282085125,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -922,12 +922,12 @@
     }
    ],
    "trailingAnnualDividend": 4.195,
-   "trailingYield": 13.68232224396608,
+   "trailingYield": 13.840316727152757,
    "trailing12mSum": 4.195,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 1526,
+   "aumBillionTwd": 1506,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00918"
@@ -938,8 +938,8 @@
    "issuer": "群益證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 28.65,
-   "closeDate": "2026-12-03",
+   "price": 28.05,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 1.1,
     "exDate": "2026-09-16"
@@ -952,7 +952,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 17.452006980802793,
+   "annualizedYield": 17.825311942959,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -977,12 +977,12 @@
     }
    ],
    "trailingAnnualDividend": 3.42,
-   "trailingYield": 11.937172774869111,
+   "trailingYield": 12.192513368983956,
    "trailing12mSum": 3.42,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 5851,
+   "aumBillionTwd": 5725,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00919"
@@ -993,8 +993,8 @@
    "issuer": "復華證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 23.86,
-   "closeDate": "2026-12-03",
+   "price": 23.41,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.38,
     "exDate": "2026-11-18"
@@ -1007,7 +1007,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 19.11148365465214,
+   "annualizedYield": 19.478855190089707,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -1067,12 +1067,12 @@
     }
    ],
    "trailingAnnualDividend": 2.82,
-   "trailingYield": 11.81894383906119,
+   "trailingYield": 12.04613413071337,
    "trailing12mSum": 2.35,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 1506,
+   "aumBillionTwd": 1475,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00929"
@@ -1083,8 +1083,8 @@
    "issuer": "永豐證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 21.04,
-   "closeDate": "2026-12-03",
+   "price": 20.76,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.75,
     "exDate": "2026-11-24"
@@ -1094,7 +1094,7 @@
    "frequency": "雙月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 6,
-   "annualizedYield": 21.38783269961977,
+   "annualizedYield": 21.67630057803468,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -1129,12 +1129,12 @@
     }
    ],
    "trailingAnnualDividend": 1.9992,
-   "trailingYield": 9.501901140684412,
+   "trailingYield": 9.630057803468208,
    "trailing12mSum": 1.666,
    "trailing12mCount": 5,
    "trailingBasis": "配息紀錄不足一年，以近 5 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 34,
+   "aumBillionTwd": 33,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00930"
@@ -1145,8 +1145,8 @@
    "issuer": "兆豐國際證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 15.41,
-   "closeDate": "2026-12-03",
+   "price": 15.31,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.23,
     "exDate": "2026-11-17"
@@ -1156,7 +1156,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 4,
-   "annualizedYield": 5.970149253731343,
+   "annualizedYield": 6.0091443500979755,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -1186,12 +1186,12 @@
     }
    ],
    "trailingAnnualDividend": 1.1,
-   "trailingYield": 7.1382219338092145,
+   "trailingYield": 7.184846505551927,
    "trailing12mSum": 1.1,
    "trailing12mCount": 5,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 16,
+   "aumBillionTwd": 15,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00932"
@@ -1202,8 +1202,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 26.25,
-   "closeDate": "2026-12-03",
+   "price": 25.91,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.5,
     "exDate": "2026-11-17"
@@ -1216,7 +1216,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 18.28571428571429,
+   "annualizedYield": 18.525665766113473,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -1276,12 +1276,12 @@
     }
    ],
    "trailingAnnualDividend": 2.982,
-   "trailingYield": 11.360000000000001,
+   "trailingYield": 11.509069857197995,
    "trailing12mSum": 2.485,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 145,
+   "aumBillionTwd": 142,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00934"
@@ -1292,8 +1292,8 @@
    "issuer": "台新證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 18.99,
-   "closeDate": "2026-12-03",
+   "price": 18.65,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.16,
     "exDate": "2026-11-16"
@@ -1303,7 +1303,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 10.110584518167457,
+   "annualizedYield": 10.29490616621984,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -1363,12 +1363,12 @@
     }
    ],
    "trailingAnnualDividend": 1.4182,
-   "trailingYield": 7.468141126908899,
+   "trailingYield": 7.604289544235924,
    "trailing12mSum": 1.3,
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 35,
+   "aumBillionTwd": 34,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00936"
@@ -1379,8 +1379,8 @@
    "issuer": "統一證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 21.71,
-   "closeDate": "2026-12-03",
+   "price": 21.4,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.15,
     "exDate": "2026-12-01"
@@ -1390,7 +1390,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 8.291110087517271,
+   "annualizedYield": 8.411214953271028,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -1450,12 +1450,12 @@
     }
    ],
    "trailingAnnualDividend": 1.212,
-   "trailingYield": 5.58268079226163,
+   "trailingYield": 5.663551401869158,
    "trailing12mSum": 1.01,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 252,
+   "aumBillionTwd": 248,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00939"
@@ -1466,8 +1466,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 11.61,
-   "closeDate": "2026-12-03",
+   "price": 11.41,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.06,
     "exDate": "2026-11-10"
@@ -1480,7 +1480,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 1033.59173126615,
+   "annualizedYield": 1051.70902716915,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -1540,12 +1540,12 @@
     }
    ],
    "trailingAnnualDividend": 0.5945,
-   "trailingYield": 5.120585701981051,
+   "trailingYield": 5.21034180543383,
    "trailing12mSum": 0.545,
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 577,
+   "aumBillionTwd": 566,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00940"
@@ -1556,8 +1556,8 @@
    "issuer": "兆豐國際證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 18.07,
-   "closeDate": "2026-12-03",
+   "price": 18.05,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.35,
     "exDate": "2026-11-17"
@@ -1570,7 +1570,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 14.609850581073601,
+   "annualizedYield": 14.626038781163436,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -1630,7 +1630,7 @@
     }
    ],
    "trailingAnnualDividend": 1.8415,
-   "trailingYield": 10.190924183729939,
+   "trailingYield": 10.202216066481993,
    "trailing12mSum": 1.688,
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
@@ -1646,8 +1646,8 @@
    "issuer": "野村證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 19,
-   "closeDate": "2026-12-03",
+   "price": 18.8,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.109,
     "exDate": "2026-11-17"
@@ -1660,7 +1660,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 6.88421052631579,
+   "annualizedYield": 6.957446808510638,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -1720,7 +1720,7 @@
     }
    ],
    "trailingAnnualDividend": 0.912,
-   "trailingYield": 4.8,
+   "trailingYield": 4.851063829787234,
    "trailing12mSum": 0.76,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
@@ -1736,8 +1736,8 @@
    "issuer": "群益證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 13.25,
-   "closeDate": "2026-12-03",
+   "price": 12.95,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.058,
     "exDate": "2026-12-03"
@@ -1747,7 +1747,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 5.252830188679246,
+   "annualizedYield": 5.374517374517375,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -1812,12 +1812,12 @@
     }
    ],
    "trailingAnnualDividend": 0.696,
-   "trailingYield": 5.252830188679245,
+   "trailingYield": 5.374517374517374,
    "trailing12mSum": 0.638,
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 51,
+   "aumBillionTwd": 50,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00946"
@@ -1828,8 +1828,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "日本",
-   "price": 13.61,
-   "closeDate": "2026-12-03",
+   "price": 13.57,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.3,
     "exDate": "2026-10-19"
@@ -1839,7 +1839,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.817046289493021,
+   "annualizedYield": 8.843036109064112,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -1869,7 +1869,7 @@
     }
    ],
    "trailingAnnualDividend": 1.06,
-   "trailingYield": 7.7883908890521685,
+   "trailingYield": 7.811348563006633,
    "trailing12mSum": 1.06,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
@@ -1885,8 +1885,8 @@
    "issuer": "富蘭克林華美證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 12.1,
-   "closeDate": "2026-12-03",
+   "price": 11.92,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.09,
     "exDate": "2026-11-17"
@@ -1896,7 +1896,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 8.925619834710744,
+   "annualizedYield": 9.060402684563758,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -1956,12 +1956,12 @@
     }
    ],
    "trailingAnnualDividend": 1.4028,
-   "trailingYield": 11.593388429752066,
+   "trailingYield": 11.768456375838927,
    "trailing12mSum": 1.169,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 94,
+   "aumBillionTwd": 92,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00961"
@@ -1972,8 +1972,8 @@
    "issuer": "台新證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 12.17,
-   "closeDate": "2026-12-03",
+   "price": 11.92,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.08,
     "exDate": "2026-11-16"
@@ -1983,7 +1983,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 7.8882497945768275,
+   "annualizedYield": 8.053691275167784,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -2043,12 +2043,12 @@
     }
    ],
    "trailingAnnualDividend": 1.2109,
-   "trailingYield": 9.949876746096962,
+   "trailingYield": 10.158557046979867,
    "trailing12mSum": 1.11,
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 27,
+   "aumBillionTwd": 26,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00962"
@@ -2059,8 +2059,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "全球",
-   "price": 12.35,
-   "closeDate": "2026-12-03",
+   "price": 12.24,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.1,
     "exDate": "2026-11-17"
@@ -2073,7 +2073,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 9.716599190283402,
+   "annualizedYield": 9.803921568627452,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -2133,7 +2133,7 @@
     }
    ],
    "trailingAnnualDividend": 0.9012,
-   "trailingYield": 7.297165991902835,
+   "trailingYield": 7.362745098039215,
    "trailing12mSum": 0.751,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
@@ -2149,8 +2149,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "亞太",
-   "price": 13.23,
-   "closeDate": "2026-12-03",
+   "price": 13.1,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.2,
     "exDate": "2026-11-17"
@@ -2163,7 +2163,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 7.256235827664398,
+   "annualizedYield": 7.328244274809161,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -2223,7 +2223,7 @@
     }
    ],
    "trailingAnnualDividend": 1.4592,
-   "trailingYield": 11.029478458049887,
+   "trailingYield": 11.138931297709924,
    "trailing12mSum": 1.216,
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
@@ -2239,8 +2239,8 @@
    "issuer": "野村證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "日本",
-   "price": 22.46,
-   "closeDate": "2026-12-03",
+   "price": 22.43,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.22,
     "exDate": "2026-09-16"
@@ -2253,7 +2253,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 4,
-   "annualizedYield": 3.9180765805877114,
+   "annualizedYield": 3.923316986179224,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -2278,7 +2278,7 @@
     }
    ],
    "trailingAnnualDividend": 0.98,
-   "trailingYield": 4.363312555654496,
+   "trailingYield": 4.369148461881409,
    "trailing12mSum": 0.98,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
@@ -2294,8 +2294,8 @@
    "issuer": "安聯證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 12.95,
-   "closeDate": "2026-12-03",
+   "price": 12.6,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.473,
     "exDate": "2026-10-19"
@@ -2305,7 +2305,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 14.610038610038611,
+   "annualizedYield": 15.015873015873016,
    "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
@@ -2335,12 +2335,12 @@
     }
    ],
    "trailingAnnualDividend": 1.324,
-   "trailingYield": 10.223938223938225,
+   "trailingYield": 10.50793650793651,
    "trailing12mSum": 1.324,
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 94,
+   "aumBillionTwd": 92,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00984A"
@@ -2351,8 +2351,8 @@
    "issuer": "野村證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 9.1,
-   "closeDate": "2026-12-03",
+   "price": 8.89,
+   "closeDate": "2026-12-04",
    "latestDividend": {
     "amount": 0.29,
     "exDate": "2026-09-16"
@@ -2365,7 +2365,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方公開說明書",
    "paymentsPerYear": 4,
-   "annualizedYield": 5.802197802197803,
+   "annualizedYield": 5.9392575928008995,
    "yieldBasis": "下次配息（公告預估）",
    "recentDividends": [
     {
@@ -2375,12 +2375,12 @@
     }
    ],
    "trailingAnnualDividend": 1.16,
-   "trailingYield": 12.747252747252746,
+   "trailingYield": 13.048368953880763,
    "trailing12mSum": 0.29,
    "trailing12mCount": 1,
    "trailingBasis": "配息紀錄不足一年，以近 1 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 98,
+   "aumBillionTwd": 95,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00999A"
