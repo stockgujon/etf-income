@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T12:56:43.345Z",
+ "asOf": "2026-12-09T21:25:06.243Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -60,7 +60,7 @@
    "trailing12mCount": 5,
    "trailingBasis": "配息紀錄不足一年，以近 5 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 281,
+   "aumBillionTwd": 279,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00400A"
@@ -88,7 +88,7 @@
    "trailing12mCount": 0,
    "trailingBasis": "尚無配息紀錄",
    "trailingComplete": false,
-   "aumBillionTwd": 185,
+   "aumBillionTwd": 183,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方基金名稱與公開資料",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00405A"
@@ -145,7 +145,7 @@
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 7331,
+   "aumBillionTwd": 7300,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/0056"
@@ -442,9 +442,9 @@
    ],
    "trailingAnnualDividend": 1.32,
    "trailingYield": 5.120248254460822,
-   "trailing12mSum": 1.1,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailing12mSum": 1.21,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 18,
    "hasIncomeEqualization": true,
@@ -617,7 +617,7 @@
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 5820,
+   "aumBillionTwd": 5769,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00878"
@@ -745,9 +745,9 @@
    ],
    "trailingAnnualDividend": 0.9,
    "trailingYield": 5.408653846153847,
-   "trailing12mSum": 0.75,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailing12mSum": 0.825,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 234,
    "hasIncomeEqualization": true,
@@ -869,7 +869,7 @@
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 138,
+   "aumBillionTwd": 137,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00915"
@@ -924,7 +924,7 @@
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 1488,
+   "aumBillionTwd": 1478,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00918"
@@ -979,7 +979,7 @@
    "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
-   "aumBillionTwd": 5684,
+   "aumBillionTwd": 5651,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00919"
@@ -1069,7 +1069,7 @@
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 1466,
+   "aumBillionTwd": 1460,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00929"
@@ -1278,7 +1278,7 @@
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 141,
+   "aumBillionTwd": 140,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00934"
@@ -1365,7 +1365,7 @@
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 34,
+   "aumBillionTwd": 33,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00936"
@@ -1452,7 +1452,7 @@
    "trailing12mCount": 10,
    "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 243,
+   "aumBillionTwd": 241,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00939"
@@ -1467,22 +1467,19 @@
    "closeDate": "2026-12-09",
    "latestDividend": {
     "amount": 0.06,
-    "exDate": "2026-11-10"
-   },
-   "nextDividend": {
-    "amount": 0.06,
     "exDate": "2026-12-10"
    },
-   "nextDividendSource": "證交所配息清單",
+   "nextDividend": null,
+   "nextDividendSource": null,
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
    "annualizedYield": 6.440071556350627,
-   "yieldBasis": "下次已公告配息",
+   "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
      "amount": 0.06,
-     "exDate": null,
+     "exDate": "2026-12-10",
      "paymentDate": "2027-01-04"
     },
     {
@@ -1547,7 +1544,7 @@
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 559,
+   "aumBillionTwd": 552,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00940"
@@ -1824,7 +1821,7 @@
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 49,
+   "aumBillionTwd": 48,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00946"
@@ -1962,11 +1959,11 @@
      "paymentDate": "2026-02-11"
     }
    ],
-   "trailingAnnualDividend": 1.4028,
-   "trailingYield": 12.041201716738199,
-   "trailing12mSum": 1.169,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailingAnnualDividend": 1.3735,
+   "trailingYield": 11.78969957081545,
+   "trailing12mSum": 1.259,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 89,
    "hasIncomeEqualization": true,
@@ -2055,7 +2052,7 @@
    "trailing12mCount": 11,
    "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 25,
+   "aumBillionTwd": 24,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00962"
@@ -2387,7 +2384,7 @@
    "trailing12mCount": 1,
    "trailingBasis": "配息紀錄不足一年，以近 1 次平均推估",
    "trailingComplete": false,
-   "aumBillionTwd": 90,
+   "aumBillionTwd": 89,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00999A"
