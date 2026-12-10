@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T15:28:22.716Z",
+ "asOf": "2026-12-10T23:10:51.984Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -554,10 +554,10 @@
      "paymentDate": "2025-12-12"
     }
    ],
-   "trailingAnnualDividend": 0.84,
-   "trailingYield": 5.706521739130435,
-   "trailing12mSum": 0.84,
-   "trailing12mCount": 4,
+   "trailingAnnualDividend": 1.05,
+   "trailingYield": 7.133152173913043,
+   "trailing12mSum": 1.05,
+   "trailing12mCount": 5,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
    "aumBillionTwd": 2,
@@ -611,10 +611,10 @@
      "paymentDate": "2025-12-12"
     }
    ],
-   "trailingAnnualDividend": 2.49,
-   "trailingYield": 8.752196836555362,
-   "trailing12mSum": 2.49,
-   "trailing12mCount": 4,
+   "trailingAnnualDividend": 3.74,
+   "trailingYield": 13.145869947275923,
+   "trailing12mSum": 3.74,
+   "trailing12mCount": 5,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
    "aumBillionTwd": 5815,
@@ -1272,11 +1272,11 @@
      "paymentDate": "2026-02-23"
     }
    ],
-   "trailingAnnualDividend": 2.982,
-   "trailingYield": 11.61214953271028,
-   "trailing12mSum": 2.485,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailingAnnualDividend": 3.2564,
+   "trailingYield": 12.680685358255452,
+   "trailing12mSum": 2.985,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 141,
    "hasIncomeEqualization": true,
@@ -1723,11 +1723,11 @@
      "paymentDate": "2026-02-12"
     }
    ],
-   "trailingAnnualDividend": 0.912,
-   "trailingYield": 4.903225806451612,
-   "trailing12mSum": 0.76,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailingAnnualDividend": 0.948,
+   "trailingYield": 5.096774193548387,
+   "trailing12mSum": 0.869,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 10,
    "hasIncomeEqualization": true,
@@ -2136,11 +2136,11 @@
      "paymentDate": "2026-02-23"
     }
    ],
-   "trailingAnnualDividend": 0.9012,
-   "trailingYield": 7.344743276283619,
-   "trailing12mSum": 0.751,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailingAnnualDividend": 0.9284,
+   "trailingYield": 7.566422167889161,
+   "trailing12mSum": 0.851,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 16,
    "hasIncomeEqualization": true,
@@ -2226,11 +2226,11 @@
      "paymentDate": "2026-02-23"
     }
    ],
-   "trailingAnnualDividend": 1.4592,
-   "trailingYield": 11.173047473200612,
-   "trailing12mSum": 1.216,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailingAnnualDividend": 1.5447,
+   "trailingYield": 11.82771822358346,
+   "trailing12mSum": 1.416,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 14,
    "hasIncomeEqualization": true,
