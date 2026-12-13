@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T14:32:55.755Z",
+ "asOf": "2026-12-13T21:58:39.096Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -497,10 +497,10 @@
      "paymentDate": "2025-12-15"
     }
    ],
-   "trailingAnnualDividend": 3.614,
-   "trailingYield": 4.380606060606061,
-   "trailing12mSum": 3.614,
-   "trailing12mCount": 4,
+   "trailingAnnualDividend": 5.442,
+   "trailingYield": 6.596363636363637,
+   "trailing12mSum": 5.442,
+   "trailing12mCount": 5,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
    "aumBillionTwd": 16,
@@ -1063,11 +1063,11 @@
      "paymentDate": "2026-02-13"
     }
    ],
-   "trailingAnnualDividend": 2.82,
-   "trailingYield": 12.742882964301852,
-   "trailing12mSum": 2.35,
-   "trailing12mCount": 10,
-   "trailingBasis": "配息紀錄不足一年，以近 10 次平均推估",
+   "trailingAnnualDividend": 2.9782,
+   "trailingYield": 13.45774966109354,
+   "trailing12mSum": 2.73,
+   "trailing12mCount": 11,
+   "trailingBasis": "配息紀錄不足一年，以近 11 次平均推估",
    "trailingComplete": false,
    "aumBillionTwd": 1422,
    "hasIncomeEqualization": true,
