@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T15:50:11.711Z",
+ "asOf": "2026-12-15T02:15:30.335Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -502,10 +502,10 @@
      "paymentDate": "2025-12-15"
     }
    ],
-   "trailingAnnualDividend": 5.442,
-   "trailingYield": 6.544798556825014,
-   "trailing12mSum": 5.442,
-   "trailing12mCount": 5,
+   "trailingAnnualDividend": 4.79,
+   "trailingYield": 5.7606734816596505,
+   "trailing12mSum": 4.79,
+   "trailing12mCount": 4,
    "trailingBasis": "近 12 個月實際配息",
    "trailingComplete": true,
    "aumBillionTwd": 16,
@@ -1307,23 +1307,20 @@
    "price": 17.78,
    "closeDate": "2026-12-14",
    "latestDividend": {
-    "amount": 0.16,
-    "exDate": "2026-11-16"
-   },
-   "nextDividend": {
     "amount": 0.12,
     "exDate": "2026-12-15"
    },
-   "nextDividendSource": "證交所配息清單",
+   "nextDividend": null,
+   "nextDividendSource": null,
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
    "annualizedYield": 8.09898762654668,
-   "yieldBasis": "下次已公告配息",
+   "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
      "amount": 0.12,
-     "exDate": null,
+     "exDate": "2026-12-15",
      "paymentDate": "2027-01-06"
     },
     {
@@ -2015,23 +2012,20 @@
    "price": 11.22,
    "closeDate": "2026-12-14",
    "latestDividend": {
-    "amount": 0.08,
-    "exDate": "2026-11-16"
-   },
-   "nextDividend": {
     "amount": 0.02,
     "exDate": "2026-12-15"
    },
-   "nextDividendSource": "證交所配息清單",
+   "nextDividend": null,
+   "nextDividendSource": null,
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
    "annualizedYield": 2.13903743315508,
-   "yieldBasis": "下次已公告配息",
+   "yieldBasis": "最近一次配息",
    "recentDividends": [
     {
      "amount": 0.02,
-     "exDate": null,
+     "exDate": "2026-12-15",
      "paymentDate": "2027-01-06"
     },
     {
